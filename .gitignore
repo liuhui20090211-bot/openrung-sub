@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Generated live snapshots (short-lived node credentials)
+openrung-sub.txt
+openrung-clash.yaml
+openrung-links.txt
+
+# Local secrets / deployment state
+.env
+.env.*
+!.env.example
+*.local.yaml
+*.local.yml
+.wrangler/
+node_modules/
+dist/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
